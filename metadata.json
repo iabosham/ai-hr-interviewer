@@ -1,0 +1,7 @@
+{
+  "name": "AI HR Interviewer",
+  "description": "An AI-powered HR manager that conducts real-time voice interviews with candidates based on their CV and a job description, all in Egyptian Arabic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
